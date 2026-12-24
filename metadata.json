@@ -1,0 +1,6 @@
+{
+  "name": "MicroIntern",
+  "description": "Small tasks, real experience. A micro-internship board connecting businesses with students, featuring public student work portfolios, task applications, and persistent inquiry handling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

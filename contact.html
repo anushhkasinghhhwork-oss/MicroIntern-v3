@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact MicroIntern</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="logo">Micro<span>Intern</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="tasks.html">Find Tasks</a></li>
+        <li><a href="profiles.html">Student Work</a></li>
+        <li><a href="rate.html">Rate My Project</a></li>
+        <li><a href="contact.html" class="active">Contact Us</a></li>
+      </ul>
+      <div class="auth-buttons">
+        <a href="login.html" class="nav-text-link">Log in</a>
+        <a href="post-task.html" class="btn btn-primary">Post a Task</a>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <main>
+    <header class="page-hero">
+      <div class="wrap-narrow" style="max-width:1060px;">
+        <p class="eyebrow">Get in touch</p>
+        <h1>We'd love to hear from you</h1>
+      </div>
+    </header>
+
+    <section class="contact-layout">
+      <div class="contact-info">
+        <h2>Whether you're a student or a business</h2>
+        <p>
+          Have a question about posting a task, publishing student portfolio work, or payouts?
+          Send us an email using the form and it will be dispatched and saved to our database.
+        </p>
+        <div class="info-card">
+          <div class="info-row"><span class="k">Email</span><span>hello@microintern.example</span></div>
+          <div class="info-row"><span class="k">Support</span><span>Mon–Sat, 10am–7pm IST</span></div>
+          <div class="info-row"><span class="k">Based in</span><span>Ghaziabad, Uttar Pradesh, India</span></div>
+        </div>
+      </div>
+
+      <form class="contact-form">
+        <div class="form-success" id="mail-success" role="status"></div>
+        <p class="form-error" id="mail-error"></p>
+
+        <div class="row-2">
+          <div>
+            <label for="role">I am a</label>
+            <select id="role">
+              <option value="Student">Student</option>
+              <option value="Business">Business</option>
+              <option value="Just browsing">Just browsing</option>
+            </select>
+          </div>
+          <div>
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your name" required />
+          </div>
+        </div>
+
+        <div class="row-2">
+          <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="you@example.com" required />
+          </div>
+          <div>
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="e.g. Question about posting a task" />
+          </div>
+        </div>
+
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="How can we help?" required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Send Mail</button>
+      </form>
+    </section>
+
+    <section class="inquiries-section">
+      <div class="inquiries-inner">
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;flex-wrap:wrap;">
+          <div>
+            <h2 style="font-size:1.5rem;">Saved contact inquiries</h2>
+            <p class="form-note" style="margin-top:0.2rem;">
+              Every message sent from this page is stored persistently on the server.
+            </p>
+          </div>
+          <span class="form-note tabular" id="inquiries-count"></span>
+        </div>
+        <div class="inquiries-grid" id="inquiries-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">Micro<span>Intern</span></div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <a href="tasks.html">Find Tasks</a>
+          <a href="profiles.html">Student Work</a>
+          <a href="about.html">About</a>
+          <a href="post-task.html">Post a Task</a>
+        </div>
+        <div class="footer-col">
+          <h4>Account</h4>
+          <a href="login.html">Log in</a>
+          <a href="register.html">Register</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+      </div>
+    </div>
+    <p class="footer-bottom">© 2026 MicroIntern. All rights reserved.</p>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/contact.js"></script>
+</body>
+</html>

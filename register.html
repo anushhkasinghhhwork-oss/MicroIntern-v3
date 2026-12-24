@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register — MicroIntern</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="logo">Micro<span>Intern</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="tasks.html">Find Tasks</a></li>
+        <li><a href="profiles.html">Student Work</a></li>
+        <li><a href="rate.html">Rate My Project</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+      <div class="auth-buttons">
+        <a href="login.html" class="nav-text-link">Log in</a>
+        <a href="post-task.html" class="btn btn-primary">Post a Task</a>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <main class="auth-wrap">
+    <div class="auth-card">
+      <p class="eyebrow-dark">Join the board</p>
+      <h1>Create an account</h1>
+      <p>Tell us who you are so we can show you the right side of the board.</p>
+
+      <div class="role-toggle">
+        <label>
+          <input type="radio" name="role" value="student" checked />
+          <span>I'm a student</span>
+        </label>
+        <label>
+          <input type="radio" name="role" value="business" />
+          <span>I'm a business</span>
+        </label>
+      </div>
+
+      <form class="auth-form">
+        <div>
+          <label for="name">Full name</label>
+          <input type="text" id="name" placeholder="Your name" required />
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="you@example.com" required />
+        </div>
+        <div>
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="At least 6 characters" minlength="6" required />
+        </div>
+        <div id="student-fields" style="display:flex;flex-direction:column;gap:0.95rem;">
+          <div>
+            <label for="college">College / course <span class="form-note">(optional)</span></label>
+            <input type="text" id="college" placeholder="e.g. MCA · KIET Group of Institutions" />
+          </div>
+          <div>
+            <label for="skills">Skills <span class="form-note">(optional, comma-separated)</span></label>
+            <input type="text" id="skills" placeholder="e.g. Python, Canva, Excel" />
+          </div>
+        </div>
+        <div id="business-fields" hidden>
+          <div>
+            <label for="bizname">Business name</label>
+            <input type="text" id="bizname" placeholder="Your business" />
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Create Account</button>
+      </form>
+
+      <p class="auth-switch">Already have an account? <a href="login.html">Log in</a></p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-bottom">© 2026 MicroIntern. All rights reserved.</p>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

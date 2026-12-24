@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rate my project — MicroIntern</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="logo">Micro<span>Intern</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="tasks.html">Find Tasks</a></li>
+        <li><a href="profiles.html">Student Work</a></li>
+        <li><a href="rate.html">Rate My Project</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+      <div class="auth-buttons">
+        <a href="login.html" class="nav-text-link">Log in</a>
+        <a href="post-task.html" class="btn btn-primary">Post a Task</a>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <main class="auth-wrap">
+    <div class="auth-card">
+      <h1>Rate my project</h1>
+      <p>Upload your work and see how well it fits what small businesses ask for.</p>
+      <form id="rate-form" style="display:flex;flex-direction:column;gap:0.95rem;">
+        <div><label for="r-title">Project title</label><input type="text" id="r-title" required /></div>
+        <div><label for="r-cat">Type of work</label><select id="r-cat"></select></div>
+        <div><label for="r-desc">What did you make, and for which kind of business?</label><textarea id="r-desc" rows="5" minlength="30" required></textarea></div>
+        <div><label for="r-file">Project file <span class="form-note">(image, PDF, text or code, up to 3 MB)</span></label><input type="file" id="r-file" accept=".png,.jpg,.jpeg,.webp,.pdf,.txt,.md,.csv,.html,.css,.js,.py,.java" required /></div>
+        <button type="submit" class="btn btn-primary btn-block">Rate project</button>
+      </form>
+      <div id="r-result" role="status" style="margin-top:1.25rem;"></div>
+      <div id="r-history" style="margin-top:1.25rem;"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-bottom">© 2026 MicroIntern. All rights reserved.</p>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/rate.js"></script>
+</body>
+</html>

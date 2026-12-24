@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Find Tasks — MicroIntern</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="logo">Micro<span>Intern</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="tasks.html" class="active">Find Tasks</a></li>
+        <li><a href="profiles.html">Student Work</a></li>
+        <li><a href="rate.html">Rate My Project</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+      <div class="auth-buttons">
+        <a href="login.html" class="nav-text-link">Log in</a>
+        <a href="post-task.html" class="btn btn-primary">Post a Task</a>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <main>
+    <header class="board-head">
+      <div class="board-head-flex">
+        <div>
+          <h1>Find your next task</h1>
+          <p>Filter by category to find tasks that fit your skills. Click any card to read the full brief.</p>
+        </div>
+      </div>
+    </header>
+
+    <div class="filter-bar">
+      <button type="button" data-category="all" class="active">All Tasks</button>
+      <button type="button" data-category="design">Design</button>
+      <button type="button" data-category="data">Data Entry</button>
+      <button type="button" data-category="content">Content Writing</button>
+      <button type="button" data-category="marketing">Marketing</button>
+      <button type="button" data-category="dev">Web Dev</button>
+      <button type="button" data-category="video">Video Editing</button>
+      <button type="button" data-category="research">Research</button>
+    </div>
+
+    <div class="board-tools">
+      <input type="search" id="task-search" placeholder="Search tasks, skills or businesses…" aria-label="Search tasks" />
+      <select id="task-sort" aria-label="Sort tasks">
+        <option value="newest">Newest first</option>
+        <option value="pay-high">Pay: high to low</option>
+        <option value="pay-low">Pay: low to high</option>
+      </select>
+      <span class="task-count" id="task-count"></span>
+    </div>
+
+    <div class="task-board" id="task-board">
+      <p class="form-note" style="grid-column:1/-1;">Loading tasks…</p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">Micro<span>Intern</span></div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <a href="tasks.html">Find Tasks</a>
+          <a href="profiles.html">Student Work</a>
+          <a href="about.html">About</a>
+          <a href="post-task.html">Post a Task</a>
+        </div>
+        <div class="footer-col">
+          <h4>Account</h4>
+          <a href="login.html">Log in</a>
+          <a href="register.html">Register</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+      </div>
+    </div>
+    <p class="footer-bottom">© 2026 MicroIntern. All rights reserved.</p>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/tasks.js"></script>
+</body>
+</html>

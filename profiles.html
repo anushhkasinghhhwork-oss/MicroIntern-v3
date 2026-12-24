@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Work &amp; Profiles — MicroIntern</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="logo">Micro<span>Intern</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="tasks.html">Find Tasks</a></li>
+        <li><a href="profiles.html" class="active">Student Work</a></li>
+        <li><a href="rate.html">Rate My Project</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+      <div class="auth-buttons">
+        <a href="login.html" class="nav-text-link">Log in</a>
+        <a href="post-task.html" class="btn btn-primary">Post a Task</a>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <main>
+    <header class="board-head">
+      <div class="board-head-flex">
+        <div>
+          <p class="eyebrow">Public student portfolios</p>
+          <h1>Student work &amp; profiles</h1>
+          <p>
+            Browse verified micro-internship deliverables submitted by students across India.
+            Anyone visiting MicroIntern can inspect samples, read client feedback, and publish new work.
+          </p>
+        </div>
+        <button type="button" id="open-publish-work" class="btn btn-primary">+ Add Student Work</button>
+      </div>
+    </header>
+
+    <div class="board-tools" style="margin-top:1.5rem;">
+      <div class="segmented-tabs">
+        <button type="button" id="tab-work" class="active">Student Work Gallery</button>
+        <button type="button" id="tab-directory">Student Directory</button>
+      </div>
+      <input type="search" id="profile-search" placeholder="Search work, student name, college, or tool…" aria-label="Search students and work" />
+    </div>
+
+    <div class="filter-bar" id="work-category-bar" style="margin-top:1rem;">
+      <button type="button" data-category="all" class="active">All Work</button>
+      <button type="button" data-category="design">Design</button>
+      <button type="button" data-category="data">Data Entry</button>
+      <button type="button" data-category="content">Content Writing</button>
+      <button type="button" data-category="marketing">Marketing</button>
+      <button type="button" data-category="dev">Web Dev</button>
+      <button type="button" data-category="video">Video Editing</button>
+      <button type="button" data-category="research">Research</button>
+    </div>
+
+    <div class="work-grid" id="work-grid">
+      <p class="form-note" style="grid-column:1/-1;">Loading student work…</p>
+    </div>
+
+    <div class="profile-grid" id="profile-grid" hidden></div>
+  </main>
+
+  <!-- Work Preview Modal -->
+  <div class="modal-backdrop" id="work-modal" role="dialog" aria-modal="true" aria-label="Student work preview">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <strong class="meta-line">Student Deliverable Preview</strong>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body" id="work-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Student Portfolio Modal -->
+  <div class="modal-backdrop" id="student-modal" role="dialog" aria-modal="true" aria-label="Student portfolio">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <strong class="meta-line">Student Portfolio</strong>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body" id="student-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Publish Student Work Modal -->
+  <div class="modal-backdrop" id="publish-modal" role="dialog" aria-modal="true" aria-label="Publish student work">
+    <div class="modal-panel narrow">
+      <div class="modal-header">
+        <div>
+          <h2 style="font-size:1.35rem;">Publish Student Work</h2>
+          <p class="form-note">Saved permanently on the server so other visitors can see it.</p>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">✕</button>
+      </div>
+      <form id="publish-work-form" class="modal-body">
+        <p class="form-error" id="pw-error"></p>
+        <div class="row-2">
+          <div>
+            <label for="pw-name">Student name</label>
+            <input type="text" id="pw-name" placeholder="e.g. Riya Saxena" required />
+          </div>
+          <div>
+            <label for="pw-school">College / course</label>
+            <input type="text" id="pw-school" placeholder="e.g. BCA · Amity University" />
+          </div>
+        </div>
+        <div>
+          <label for="pw-title">Project title</label>
+          <input type="text" id="pw-title" placeholder="e.g. Redesigned checkout FAQ & microcopy" required />
+        </div>
+        <div class="row-2">
+          <div>
+            <label for="pw-category">Category</label>
+            <select id="pw-category">
+              <option value="design">Design</option>
+              <option value="data">Data Entry</option>
+              <option value="content">Content Writing</option>
+              <option value="marketing">Marketing</option>
+              <option value="dev">Web Dev</option>
+              <option value="video">Video Editing</option>
+              <option value="research">Research</option>
+            </select>
+          </div>
+          <div>
+            <label for="pw-client">Client / organisation</label>
+            <input type="text" id="pw-client" placeholder="e.g. Sundar Bakehouse" required />
+          </div>
+        </div>
+        <div>
+          <label for="pw-summary">Summary of work delivered</label>
+          <textarea id="pw-summary" rows="3" placeholder="Briefly describe what you built or delivered." required></textarea>
+        </div>
+        <div class="row-2">
+          <div>
+            <label for="pw-tools">Tools used (comma-separated)</label>
+            <input type="text" id="pw-tools" placeholder="e.g. Figma, Google Sheets" />
+          </div>
+          <div>
+            <label for="pw-deliverables">Deliverables (comma-separated)</label>
+            <input type="text" id="pw-deliverables" placeholder="e.g. Final PDF, Figma link" />
+          </div>
+        </div>
+        <div class="row-3">
+          <div>
+            <label for="pw-pay">Payout</label>
+            <input type="text" id="pw-pay" value="₹1,500" />
+          </div>
+          <div>
+            <label for="pw-turnaround">Turnaround</label>
+            <input type="text" id="pw-turnaround" value="2 days" />
+          </div>
+          <div>
+            <label for="pw-ptype">Sample format</label>
+            <select id="pw-ptype">
+              <option value="copy">Copy excerpt</option>
+              <option value="code">Code snippet</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label for="pw-sample">Sample excerpt or code snippet</label>
+          <textarea id="pw-sample" rows="3" placeholder="Paste a short writing sample or code snippet..."></textarea>
+        </div>
+        <div>
+          <label for="pw-feedback">Client note (optional)</label>
+          <input type="text" id="pw-feedback" placeholder="e.g. Clean delivery ahead of schedule." />
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Publish to Gallery</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">Micro<span>Intern</span></div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <a href="tasks.html">Find Tasks</a>
+          <a href="profiles.html">Student Work</a>
+          <a href="about.html">About</a>
+          <a href="post-task.html">Post a Task</a>
+        </div>
+        <div class="footer-col">
+          <h4>Account</h4>
+          <a href="login.html">Log in</a>
+          <a href="register.html">Register</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+      </div>
+    </div>
+    <p class="footer-bottom">© 2026 MicroIntern. All rights reserved.</p>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/profiles.js"></script>
+</body>
+</html>

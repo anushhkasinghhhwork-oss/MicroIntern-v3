@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MicroIntern — Small Tasks. Real Experience.</title>
+  <meta name="description" content="Small tasks, real experience. A micro-internship board connecting businesses with students, featuring public student work portfolios, task applications, and persistent inquiry handling." />
+  <meta property="og:title" content="MicroIntern — Small Tasks. Real Experience." />
+  <meta property="og:description" content="Businesses post small tasks; students deliver real work, build a public portfolio, and get paid." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="logo">Micro<span>Intern</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="tasks.html">Find Tasks</a></li>
+        <li><a href="profiles.html">Student Work</a></li>
+        <li><a href="rate.html">Rate My Project</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+      <div class="auth-buttons">
+        <a href="login.html" class="nav-text-link">Log in</a>
+        <a href="post-task.html" class="btn btn-primary">Post a Task</a>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <main>
+    <header class="hero">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">Micro-internships built for real schedules</p>
+          <h1>Small tasks. Real experience.</h1>
+          <p class="lead">
+            Businesses post focused jobs they do not have time for. Students pick them up,
+            deliver verified work, get paid, and build a public portfolio—one task at a time.
+          </p>
+          <div class="cta-buttons">
+            <a href="tasks.html" class="btn btn-primary">Find Tasks</a>
+            <a href="profiles.html" class="btn btn-ghost">Explore Student Work</a>
+          </div>
+        </div>
+        <div class="pin-stack" aria-hidden="true">
+          <div class="pin-card pin-1">
+            <span class="kicker">Design</span>
+            <h4>Instagram carousel for a bakery</h4>
+            <div class="pay">₹1,800 · 3 days</div>
+          </div>
+          <div class="pin-card pin-2">
+            <span class="kicker">Data Entry</span>
+            <h4>Clean up a vendor spreadsheet</h4>
+            <div class="pay">₹900 · 1 day</div>
+          </div>
+          <div class="pin-card pin-3">
+            <span class="kicker">Content Writing</span>
+            <h4>Write 5 product descriptions</h4>
+            <div class="pay">₹1,200 · 2 days</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-kpis" id="home-kpis">
+        <div><strong class="gold">9</strong><span>Open board tasks</span></div>
+        <div><strong>10</strong><span>Published student works</span></div>
+        <div><strong>7</strong><span>Active student contributors</span></div>
+        <div><strong>2–3 days</strong><span>Typical task turnaround</span></div>
+      </div>
+    </header>
+
+    <section class="section section-white">
+      <div class="section-split-head">
+        <div>
+          <span class="kicker">Public portfolio showcase</span>
+          <h2>Recent work delivered by students</h2>
+        </div>
+        <a href="profiles.html" class="text-action-link">View all student work →</a>
+      </div>
+      <div class="work-grid" id="home-featured-works" style="padding-top:0;padding-bottom:0;">
+        <p class="form-note">Loading student work showcase…</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Popular categories</h2>
+        <p>Every task is scoped to be finished in a few days, by one person, from a laptop.</p>
+      </div>
+      <div class="category-grid">
+        <a class="cat-card" href="tasks.html?cat=design">
+          <span class="num-index">01</span>
+          <h3>Design</h3>
+          <p>Posters, logos, social carousels</p>
+        </a>
+        <a class="cat-card" href="tasks.html?cat=data">
+          <span class="num-index">02</span>
+          <h3>Data Entry</h3>
+          <p>Spreadsheets, cleanup, pricing sheets</p>
+        </a>
+        <a class="cat-card" href="tasks.html?cat=content">
+          <span class="num-index">03</span>
+          <h3>Content Writing</h3>
+          <p>Product copy, emails, editorial posts</p>
+        </a>
+        <a class="cat-card" href="tasks.html?cat=marketing">
+          <span class="num-index">04</span>
+          <h3>Marketing</h3>
+          <p>Social calendars, ad copy, outreach</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section section-white">
+      <div class="section-head">
+        <h2>How it works</h2>
+        <p>Three steps, no long applications.</p>
+      </div>
+      <div class="how">
+        <div class="how-step">
+          <div class="num">1</div>
+          <h3>Browse the board</h3>
+          <p>Filter tasks by category, pay, and turnaround time.</p>
+        </div>
+        <div class="how-step">
+          <div class="num">2</div>
+          <h3>Claim a task</h3>
+          <p>Apply in a line or two — most businesses reply within a day.</p>
+        </div>
+        <div class="how-step">
+          <div class="num">3</div>
+          <h3>Deliver &amp; publish</h3>
+          <p>Submit your work, get paid directly, and showcase it in Student Work.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>From the board</h2>
+        <p>Real tasks lead to real feedback.</p>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <p>“I designed a bakery launch carousel over a weekend and got paid the same week. It's now the first sample I open in interviews.”</p>
+          <div class="who">Aanya Kapoor · Graphic Design, NIFT Delhi</div>
+        </div>
+        <div class="testi-card">
+          <p>“Posting a task took less time than writing a job listing. We had 300 rows of vendor pricing cleaned up in a day.”</p>
+          <div class="who">Rohan Mehta · Founder, Cartwheel Foods</div>
+        </div>
+        <div class="testi-card">
+          <p>“I've done eleven tasks now — mostly product copy and onboarding emails. Having public samples helped me win my next client.”</p>
+          <div class="who">Devika Suresh · English Literature, JMI</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <h2>Your next task is waiting</h2>
+      <p>No long onboarding. Pick a task, ship great work, and build a portfolio others can see.</p>
+      <a href="tasks.html" class="btn btn-dark">Browse the board</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">Micro<span>Intern</span></div>
+        <p class="form-note" style="color:rgba(255,255,255,0.6);margin-top:0.4rem;max-width:28ch;">Small tasks, real student portfolios, and straightforward local hiring.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <a href="tasks.html">Find Tasks</a>
+          <a href="profiles.html">Student Work</a>
+          <a href="about.html">About</a>
+          <a href="post-task.html">Post a Task</a>
+        </div>
+        <div class="footer-col">
+          <h4>Account</h4>
+          <a href="login.html">Log in</a>
+          <a href="register.html">Register</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+      </div>
+    </div>
+    <p class="footer-bottom">© 2026 MicroIntern. All rights reserved.</p>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
